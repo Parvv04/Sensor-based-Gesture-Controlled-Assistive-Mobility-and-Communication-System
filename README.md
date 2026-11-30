@@ -112,7 +112,8 @@ This integration enables users to interact with both mobility and communication 
 
 The wearable glove integrates self-built resistive flex sensors and an MPU6050 sensor to capture finger movements and hand orientation.
 
-![Wearable Gesture Recognition Glove](<img width="821" height="1280" alt="wearable-glove" src="https://github.com/user-attachments/assets/6b80fe45-38a1-4246-8d43-d5a8ab535ee4" />)
+![Wearable Gesture Recognition Glove]
+<img width="821" height="1280" alt="wearable-glove" src="https://github.com/user-attachments/assets/cbd6a099-5558-42bf-bebf-07b2c059b969" />
 
 ### 2. Assistive Wheelchair Prototype
 
