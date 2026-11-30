@@ -119,22 +119,20 @@ The wearable glove integrates self-built resistive flex sensors and an MPU6050 s
 
 The wheelchair prototype incorporates DC motors and a motor driver to enable gesture-based mobility control.
 
-![Assistive Wheelchair Prototype](<img width="1280" height="1280" alt="wheelchair-prototype" src="https://github.com/user-attachments/assets/f371b4e1-1943-44a2-8a33-846c81180f29" />
-)
+![Assistive Wheelchair Prototype]<img width="1280" height="1280" alt="wheelchair-prototype" src="https://github.com/user-attachments/assets/f371b4e1-1943-44a2-8a33-846c81180f29" />
 
 ### 3. Integrated Assistive System
 
 The wearable glove and wheelchair form the two major components of the proposed assistive mobility and communication system.
 
-![Integrated Glove and Wheelchair](<img width="1200" height="1600" alt="glove-and-wheelchair" src="https://github.com/user-attachments/assets/874384a6-108b-44c2-9126-14a579f1f643" />)
+![Integrated Glove and Wheelchair]<img width="1200" height="1600" alt="glove-and-wheelchair" src="https://github.com/user-attachments/assets/874384a6-108b-44c2-9126-14a579f1f643" />
 
 
 ### 4. Circuit Diagram
 
 The circuit diagram illustrates the hardware connections and sensor interfacing used in the system.
 
-![Project Circuit Diagram](<img width="1600" height="950" alt="circuit diagram" src="https://github.com/user-attachments/assets/6985124c-8fe9-40cd-897f-17b5663cd753" />
-)
+![Project Circuit Diagram]<img width="1600" height="950" alt="circuit diagram" src="https://github.com/user-attachments/assets/6985124c-8fe9-40cd-897f-17b5663cd753" />
 
 ---
 
