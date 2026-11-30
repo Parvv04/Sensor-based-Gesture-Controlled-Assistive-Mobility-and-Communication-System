@@ -2,6 +2,10 @@
 
 **An IoT-Based Assistive Technology Solution for Gesture Recognition, Wheelchair Mobility and Communication Assistance**
 
+## Demo Video
+
+---
+
 ## 📌 About the Project
 
 The **Sensor-Based Gesture Controlled Assistive Mobility and Communication System** is an assistive technology solution designed to improve independence, mobility and communication for individuals with physical disabilities and speech impairments.
@@ -127,8 +131,13 @@ The wearable glove and wheelchair form the two major components of the proposed 
 
 ![Integrated Glove and Wheelchair]<img width="1200" height="1600" alt="glove-and-wheelchair" src="https://github.com/user-attachments/assets/874384a6-108b-44c2-9126-14a579f1f643" />
 
+### 4. Android Communication Application - GestureSMS
 
-### 4. Circuit Diagram
+The Android-based communication interface developed as a part of assistive communication module
+
+![Andriod App]<img width="782" height="1600" alt="WhatsApp Image 2026-10-29 at 11 41 12 AM" src="https://github.com/user-attachments/assets/02816c4c-e48c-4f71-89db-453d3fda214d" />
+
+### 5. Circuit Diagram
 
 The circuit diagram illustrates the hardware connections and sensor interfacing used in the system.
 
